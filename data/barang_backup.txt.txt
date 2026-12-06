@@ -1,0 +1,5 @@
+BRG001|Mie Goreng|Makanan|Bungkus|2500|3500|29|5|true
+BRG002|Air Mineral|Minuman|Botol|2500|4000|40|5|true
+BRG003|Roti Cokelat|Makanan|Buah|3500|5000|6|5|true
+BRG004|Susu UHT|Minuman|Kotak|5000|6500|5|5|true
+BRG005|Sabun Mandi|Perawatan|Batang|3000|4500|2|5|true
